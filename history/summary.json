@@ -5,18 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/team-mir.ai.ico",
     "slug": "website",
     "status": "up",
-    "uptime": "99.29%",
+    "uptime": "99.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.73%",
-    "time": 326,
-    "timeDay": 143,
-    "timeWeek": 304,
-    "timeMonth": 246,
-    "timeYear": 274,
+    "time": 325,
+    "timeDay": 84,
+    "timeWeek": 261,
+    "timeMonth": 245,
+    "timeYear": 273,
     "dailyMinutesDown": {
-      "2025-12-23": 6,
       "2026-01-21": 838,
       "2026-01-20": 601
     }
@@ -33,10 +32,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1111,
-    "timeDay": 1105,
-    "timeWeek": 965,
-    "timeMonth": 1014,
-    "timeYear": 1205,
+    "timeDay": 1161,
+    "timeWeek": 1006,
+    "timeMonth": 1005,
+    "timeYear": 1207,
     "dailyMinutesDown": {
       "2026-02-04": 25
     }
@@ -53,12 +52,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 771,
-    "timeDay": 743,
-    "timeWeek": 770,
-    "timeMonth": 872,
-    "timeYear": 816,
+    "timeDay": 948,
+    "timeWeek": 774,
+    "timeMonth": 869,
+    "timeYear": 817,
     "dailyMinutesDown": {
-      "2025-12-23": 6,
       "2026-02-04": 25
     }
   },
@@ -73,11 +71,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 4800,
-    "timeDay": 2474,
-    "timeWeek": 2187,
-    "timeMonth": 2017,
-    "timeYear": 5363,
+    "time": 4795,
+    "timeDay": 2495,
+    "timeWeek": 2145,
+    "timeMonth": 2064,
+    "timeYear": 5366,
     "dailyMinutesDown": {
       "2026-01-31": 63,
       "2026-10-16": 168
