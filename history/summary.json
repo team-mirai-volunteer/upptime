@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.73%",
     "time": 325,
-    "timeDay": 84,
-    "timeWeek": 261,
-    "timeMonth": 245,
-    "timeYear": 273,
+    "timeDay": 216,
+    "timeWeek": 277,
+    "timeMonth": 244,
+    "timeYear": 272,
     "dailyMinutesDown": {
       "2026-01-21": 838,
       "2026-01-20": 601
@@ -26,16 +26,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/marumie.team-mir.ai.ico",
     "slug": "marumie",
     "status": "up",
-    "uptime": "99.52%",
+    "uptime": "99.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1111,
-    "timeDay": 1161,
-    "timeWeek": 1006,
-    "timeMonth": 1005,
-    "timeYear": 1207,
+    "timeDay": 831,
+    "timeWeek": 1001,
+    "timeMonth": 1000,
+    "timeYear": 1209,
     "dailyMinutesDown": {
       "2026-02-04": 25
     }
@@ -50,12 +50,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 771,
-    "timeDay": 948,
-    "timeWeek": 774,
+    "uptimeYear": "100.00%",
+    "time": 772,
+    "timeDay": 874,
+    "timeWeek": 787,
     "timeMonth": 869,
-    "timeYear": 817,
+    "timeYear": 819,
     "dailyMinutesDown": {
       "2026-02-04": 25
     }
@@ -71,11 +71,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 4795,
-    "timeDay": 2495,
-    "timeWeek": 2145,
-    "timeMonth": 2064,
-    "timeYear": 5366,
+    "time": 4789,
+    "timeDay": 2395,
+    "timeWeek": 2311,
+    "timeMonth": 2075,
+    "timeYear": 5369,
     "dailyMinutesDown": {
       "2026-01-31": 63,
       "2026-10-16": 168
